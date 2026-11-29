@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:07:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:13:01 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年11月30日</title>
+      <description><![CDATA[エステ(広告表示・法令) — 「塗るだけで引き締め」表示で確約計画、エステ運営会社が美容クリーム購入者に返金 / 美容室・理美容(料金動向) — 11月の東京都区部CPI、美容関連項目は低調で総合指数との差が続く / アイビューティー(人材・制度) — 加盟500店舗超のアイビューティー協会、優良サロン認定とIBA認定制度を開始へ / ネイル(採用) — 長崎の4席のネイルサロンが応募30名・採用3名、求人原稿で歩合と休日を明示 / 業界全般・経営(経営支援) — 国庫補助の「伴走型支援」好事例集、理容はMEO・SNS対策、美容は事業ドメイン再構築 / 業界全般・経営(男性客動向) — 男性の美容目的は「自分のため」が73.9%、情報源はインスタが過半数
+
+出典:
+Yahoo!ニュース(朝日新聞)「美容クリーム誤認表示疑い、エステ運営会社が返金へ」: https://news.yahoo.co.jp/articles/8319ad8682f01f9962089a46859cbb72f21eecde
+理美容ニュース「美容関連項目は低調 総合指数との差続く <11月の都区部CPI>」: https://ribiyo-news.jp/?p=52301
+ビュートピア「加盟サロン500店舗突破のアイビューティー協会、認定制度スタート」: https://www.beautopia.jp/222878/
+ホットペッパービューティーアカデミー「長崎のネイルサロンで応募30名・採用3名!人気の理由とは?」: https://hba.beauty.hotpepper.jp/check/83464/
+理美容ニュース「理容業はMEO・SNS対策、美容業は事業ドメイン再構築 伴走型支援の好事例」: https://ribiyo-news.jp/?p=52275
+PR TIMES(Mazeru Share)「Men's Beauty Festival 2026 来場者に聞いた最新美容事情」: https://prtimes.jp/main/html/rd/p/000000028.000108728.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-11-30.mp3" length="2164896" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年11月29日</title>
       <description><![CDATA[業界全般・経営(倒産) — 群馬の美容室運営「BIG WONDER」が破産、負債約2億円、従業員の独立で集客減 / 美容室・理美容(低価格専門店) — ヘアカラー専門店「fufu」がイオンモール伊達店を開業、全店直営160店舗超 / ヘッドスパ・リラクゼーション(FC出店) — 全メニューに40分ヘッドスパ、髪質改善サロン「monet」が広島3店舗目 / アイビューティー・ネイル(ブランド戦略) — Dstyle group.の「ungu」が創業30年目でリブランディング、ヘア・ネイル・まつげを一つのブランドに / 業界全般・経営(接客・採用) — 「決めつけない」接客と面接、リクルートのマニュアルからサロン向けのヒント / エステ(業務用商材) — ハーブピーリング後の冷却ケアに、業務用モデリングマスク「ルポゼ」を12月末発売
@@ -1507,23 +1524,6 @@ PR TIMES/K2株式会社(メンズ眉毛サロンkegirai、アイブロウ専用�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-01.mp3</guid>
       <pubDate>Tue, 01 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>326</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年8月31日</title>
-      <description><![CDATA[業界全般・経営(市場調査) — 美容代を削る客が増加、ネイルは6割が値上げ実施・検討 / 業界全般・経営(インバウンド) — サロンのインバウンド利用、美容室27.1パーセント・美容業19.0パーセントに上昇 / アイビューティー(出店) — まつげ眉毛専門店「KATE stage LASH」、練馬・熊谷・八王子に相次ぎ出店 / ネイル(新業態) — フィンランド発想のネイルサロン「SISU」、原宿に3フロアでオープン / 美容室・理美容(業務効率化) — 個人サロン向け電子カルテ「キャストファイル」、1日30分の事務作業を削減 / 業界全般・経営(人材) — 美容師・アイリスト向けキャリアメディア「アイデザイナーラボ」公開
-
-出典:
-Beautopia(お客さまの美容代、削る？残す？ 3095人のデータから読む、物価高時代のサロン利用): https://www.beautopia.jp/217239/
-理美容ニュース(理美容業のインバウンド利用が増加、美容業は19.0％に): https://ribiyo-news.jp/?p=51374
-PR TIMES/店舗情報サービス株式会社(KATE stage LASH ケイトステージラッシュ練馬店、2026年秋開業予定): https://prtimes.jp/main/html/rd/p/000000214.000161189.html
-PR TIMES/株式会社Paw(フィンランドの自然を捉えた空間で紡ぐネイルサロン『SISU』、原宿に8月29日オープン): https://prtimes.jp/main/html/rd/p/000000012.000111583.html
-PR TIMES/CASTFILE株式会社(個人サロン向け電子カルテ『キャストファイル』が1日30分の事務作業を削減): https://prtimes.jp/main/html/rd/p/000000007.000174821.html
-理美容ニュース(美容師・アイリスト向けキャリアメディア「アイデザイナーラボ」公開): https://ribiyo-news.jp/?p=51345]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-08-31.mp3" length="1948176" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-08-31.mp3</guid>
-      <pubDate>Mon, 31 Aug 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>324</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
