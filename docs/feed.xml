@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:12:08 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月6日</title>
+      <description><![CDATA[美容室・理美容(国家試験・人材育成) — 美容師国家試験、令和11年から「オールウェーブ」に代わり「セッティング」を導入 / 業界全般・経営(倒産・人材) — 11月の「人手不足」倒産は53件、前年同月比47.2%増 年間500件超えが確実に / 美容室・理美容(顧客満足) — 美容室での不満1位は「希望と違う仕上がり」 40〜60代女性中心の意識調査 / 業界全般・経営(店販・年末商戦) — 美容家電を「もらったら嬉しい」は71.3%、贈る人は7.8% ReFa調査 / 美容室・理美容(技術・社会) — 校則で禁止のブレイズ、日本ヘアブレイダーズ協会の意見書をきっかけに認められた事例 / エステ(顧客定着・コンテスト) — エステティックグランプリ「ボディ結果出し部門」、次回から通年エントリー制に
+
+出典:
+理美容ニュース「美容師国家試験、令和11年から「オールウェーブ」に代わり「セッティング」導入」: https://ribiyo-news.jp/?p=52357
+東京商工リサーチ「2026年11月の人手不足倒産」: https://www.tsr-net.co.jp/data/detail/1203563_1527.html
+理美容ニュース「美容室でイラッとすることは？ 40～60代女性を中心に意識調査」: https://ribiyo-news.jp/?p=52373
+理美容ニュース「冬のギフト、美容家電に期待 もらって嬉しい人は7割超」: https://ribiyo-news.jp/?p=52347
+理美容ニュース「校則で禁止のブレイズ、日本ヘアブレイダーズ協会の意見書をきっかけに認められた事例」: https://ribiyo-news.jp/?p=52362
+PR TIMES(エステティックグランプリ)「ボディ結果出し部門 通年エントリー」: https://prtimes.jp/main/html/rd/p/000000039.000045389.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-06.mp3" length="1939536" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-06.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>323</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月5日</title>
       <description><![CDATA[業界全般・経営(倒産) — 仙台で美容室など14事業を展開したGUILDが破産、負債約1億2,400万円 / 業界全般・経営(法規制) — 化粧品の広告規制を見直しへ、数値データや体験談の活用を検討 / エステ(人材・労務) — 日本エステティック業協会が東京都のカスハラ防止セミナーに登壇、サロン向けマニュアルを紹介 / ネイル(市場調査) — 爪の悩みを持つ人の3割以上が「サロンでケアしてみたい」、ホットペッパービューティーアカデミーが調査レポート公開 / 業界全般・経営(集客プラットフォーム) — Nailie Beautyが初回ヘア予約で最大50%還元、ネイル・アイの予約アプリが美容室集客を強化 / エステ(海外展開) — エステティックTBCが中国のSNS「小紅書」に公式旗艦店、ムダ毛ケア商品で越境EC本格化 / 美容室・理美容(表彰) — 令和8年秋の褒章、美容・理容・ネイル業界から黄綬褒章4人
@@ -1514,22 +1531,6 @@ Yahoo!ニュース/高知さんさんテレビ「【高知市】物価高を考�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-07.mp3</guid>
       <pubDate>Mon, 07 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>233</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月6日</title>
-      <description><![CDATA[業界全般・経営(DX・SNS集客) — 全理連、AIで投稿文を自動生成する「BARBER POST」を開発へ / 業界全般・経営(消費動向) — 理美容関連支出は堅調に推移、家計調査2026年7月 / 美容室・理美容(新商品) — ウエラ「アルタイム カラー」全5品、10月1日発売 / ヘッドスパ・リラクゼーション(新規事業) — 船井総合研究所、ドライヘッドスパ事業の新規参入レポート公開 / 業界全般・経営(人材・クリエイターエコノミー) — HAIRCAMPとMOSHが業務提携、美容師の技術発信を支援
-
-出典:
-理美容ニュース「全理連、AIで投稿文を生成する『BARBER POST』を開発へ」: https://ribiyo-news.jp/?p=51423
-理美容ニュース「理美容関連支出は堅調に推移〈家計調査2026年7月〉」: https://ribiyo-news.jp/?p=51432
-理美容ニュース「ウエラ『アルタイム カラー』全5品、10月1日に発売」: https://ribiyo-news.jp/?p=51427
-船井総合研究所「【全業種向け】ドライヘッドスパ事業 新規参入レポート」: https://www.funaisoken.co.jp/dl-contents/funai-healthcare__03156_S032
-MOSH株式会社プレスリリース「MOSHとHAIRCAMPが業務提携」: https://prtimes.jp/main/html/rd/p/000000091.000031615.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-06.mp3" length="1555776" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-06.mp3</guid>
-      <pubDate>Sun, 06 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>259</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
