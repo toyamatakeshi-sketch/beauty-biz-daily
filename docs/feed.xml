@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:09:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:10:25 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月8日</title>
+      <description><![CDATA[業界全般・経営(独立開業・店舗開発) — 「THE SALONS」運営会社が美容業界特化の不動産会社を設立 / 業界全般・経営(労務・税務) — 令和8年分の年末調整が変更、基礎控除の引き上げなど3点を年内に確認 / 美容室・理美容(低価格専門店・店販) — カット・カラー専門店「チョキペタ」が85店舗目、関西で初めて店販スペースを併設 / エステ(顧客調査・継続支援) — ダイエット経験者の84.4%が挫折、理由の上位は「つらい」「効果が出ない」 / エステ(美容科学) — シミの定着に「基底膜の凹凸」が関与、QSTと資生堂が皮膚モデルで解析 / 業界全般・経営(展示会) — 「ビューティーワールド 福岡」2027年2月開催、約200社が出展
+
+出典:
+理美容ニュース「美容師の独立・開業を不動産面から支援 The Salons Japanが新会社」: https://ribiyo-news.jp/?p=52385
+エステティック通信「令和8年分の年末調整はここが変わる｜エステサロンが年内に確認したい3つのポイント」: https://www.esthe.news/management/64587
+PR TIMES「カットカラー専門店 チョキペタ フレンドマート瀬田川店が12月5日(土)オープン」: https://prtimes.jp/main/html/rd/p/000000407.000049680.html
+PR TIMES「NEXER Group・エステ・ステーション 女性のダイエット経験と挫折に関する意識調査」: https://prtimes.jp/main/html/rd/p/000003769.000044800.html
+理美容ニュース「シミの定着に基底膜の凹凸が関与 QSTと資生堂が皮膚モデルで解析」: https://ribiyo-news.jp/?p=52380
+PR TIMES「約200社が出展「ビューティーワールド 福岡」2027年2月開催」: https://prtimes.jp/main/html/rd/p/000000115.000039004.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-08.mp3" length="2222064" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>370</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月7日</title>
       <description><![CDATA[エステ(市場動向・経営リスク) — エステ市場は2026年度に7期ぶりプラス予測、一方で倒産は過去最多ペース / 業界全般・経営(人件費) — 最低賃金は全国加重平均1,177円、12月2日までに全都道府県で発効 / 業界全般・経営(税制) — インボイスの「2割特例」は2026年分で終了、個人サロンは2027年から「3割特例」へ / 美容室・理美容(技術・新メニュー) — タカラベルモント、毛髪ダメージを抑える「一剤式パーマ」を研究、二剤式と同等の性能 / エステ(展示会・商材) — 「Beauty Conference Japan 東京2026」に約40社が出展、来場は1,350人超 / 美容室・理美容(人材・健康管理) — 理容師の「職業病あるある」、背景には手荒れや腰痛など現場の負担
@@ -1515,23 +1532,6 @@ LINEヤフー株式会社(PR TIMES)「ヘアサロンに特化した顧客との
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-09.mp3</guid>
       <pubDate>Wed, 09 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>289</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月8日</title>
-      <description><![CDATA[業界全般・経営(倒産) — 仙台の美容室運営会社「plus ing」が破産 / エステ(業界イベント) — 日本エステティック協会「BEAUTY FESTIVAL 2026」11月3日開催 / 業界全般・経営(集客プラットフォーム) — ネイル発の予約アプリ「Nailie」がヘア予約に最大50パーセント還元 / 美容室・理美容(経営・マーケティング) — KINUJO、暗闇フィットネス「b-monster」とコラボ企画 / 美容室・理美容(新製品・店販) — ReFa、世界対応の小型ドライヤー「SE W」を9月16日発売
-
-出典:
-小口倒産・破産開始JC-NET「【仙台】(株)plus ing／破産手続き開始決定 美容室関連事業」: https://n-seikei.jp/2026/09/plus-ing.html
-tbc東北放送/dメニューニュース「【破産開始】客の減少が止まらなかった 2010年設立の美容室運営会社 破産開始決定」: https://topics.smt.docomo.ne.jp/amp/article/tbcsendai/region/tbcsendai-2926516
-理美容ニュース「日本エステティック協会、11月3日に『BEAUTY FESTIVAL』」: https://ribiyo-news.jp/?p=51457
-PR TIMES(株式会社ネイリー)「【大好評につき9月も実施】秋のヘアチェンジもお得に！『Nailie Beauty』初回ヘア予約が実質最大半額に」: https://prtimes.jp/main/html/rd/p/000000085.000029775.html
-Beautopia「KINUJO上條社長が美容師ら67人とボクササイズ！ 話題の暗闇フィットネスb-monsterとコラボ」: https://www.beautopia.jp/216172/
-理美容ニュース「ReFa、世界対応の小型ドライヤー『SE W』を発売」: https://ribiyo-news.jp/?p=51453]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-08.mp3" length="1589760" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-08.mp3</guid>
-      <pubDate>Tue, 08 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>264</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
