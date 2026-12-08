@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:10:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:11:13 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月9日</title>
+      <description><![CDATA[業界全般・経営(人材・採用) — 理美容の新卒離職率は「突出して高くない」、日本理容美容教育センター調査 / 業界全般・経営(大手企業動向) — ビューティガレージ中間決算、売上高11.3%増の204億円、営業利益は74.7%増 / 業界全般・経営(インバウンド) — 美容サロンのインバウンド市場、2030年に2.3倍の445億円予測 / エステ(海外展開) — TBCグループ、台北に100坪超のウェルネスSPA「S Bar by SOCIÉ」2号店 / 美容室・理美容(人材育成) — 技能五輪全国大会、美容職種は加藤夏椿選手、理容職種は吉田旭寿選手が金賞 / ネイル(人材・多様性) — アビリンピックのネイル施術部門、福祉ネイルスペースPetalの坂根友美選手が金賞
+
+出典:
+理美容ニュース「理容科・美容科の新卒離職率、他学歴と比べ突出せず 日本理容美容教育センター調査」: https://ribiyo-news.jp/?p=52395
+美容業界ニュースBeautopia「ビューティガレージ中間 売上高が11.3%増の204億円、営業利益は74.7%増の9億円」: https://www.beautopia.jp/224328/
+エステティック通信「美容サロンのインバウンド市場、2030年に2.3倍の445億円予測」: https://www.esthe.news/column/64680
+PR TIMES(TBCグループ)「台湾SOCIÉ WORLDが台北市に「S Bar by SOCIÉ」第2号店をオープン」: https://prtimes.jp/main/html/rd/p/000000212.000005300.html
+理美容ニュース「第64回技能五輪全国大会、美容職種は加藤夏椿選手、理容職種は吉田旭寿選手が金賞」: https://ribiyo-news.jp/?p=52389
+理美容ニュース「アビリンピックのネイル施術部門、坂根友美選手が金賞」: https://ribiyo-news.jp/?p=52387]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-09.mp3" length="2224944" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>370</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月8日</title>
       <description><![CDATA[業界全般・経営(独立開業・店舗開発) — 「THE SALONS」運営会社が美容業界特化の不動産会社を設立 / 業界全般・経営(労務・税務) — 令和8年分の年末調整が変更、基礎控除の引き上げなど3点を年内に確認 / 美容室・理美容(低価格専門店・店販) — カット・カラー専門店「チョキペタ」が85店舗目、関西で初めて店販スペースを併設 / エステ(顧客調査・継続支援) — ダイエット経験者の84.4%が挫折、理由の上位は「つらい」「効果が出ない」 / エステ(美容科学) — シミの定着に「基底膜の凹凸」が関与、QSTと資生堂が皮膚モデルで解析 / 業界全般・経営(展示会) — 「ビューティーワールド 福岡」2027年2月開催、約200社が出展
@@ -1516,22 +1533,6 @@ ASCII STARTUP「【全国28店舗目・錦糸町に初上陸!】『メンズ眉�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-10.mp3</guid>
       <pubDate>Thu, 10 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>277</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月9日</title>
-      <description><![CDATA[業界全般・経営(集客・DX) — LINEヤフー、ヘアサロン向け「LINEビューティープラス」提供開始 / 業界全般・経営(業界イベント) — 滝川、理美容・エステ・ネイル横断の「タキガワトレードフェア2026」開催 / ヘッドスパ・リラクゼーション — ドライヘッドスパ「La HEAD」、開業半年で来店者454名のデータを公開 / 美容室・理美容(新製品・店販) — ReFa「カールアイロン プロ+」に大径38mm・42mmを追加 / エステ(新製品・セルフケア) — MTG、振動機構搭載のボディケアブラシ「ReFa BEAT BRUSH」を11月発売
-
-出典:
-LINEヤフー株式会社(PR TIMES)「ヘアサロンに特化した顧客との継続的な関係構築を支援するパッケージサービス『LINEビューティープラス』提供開始」: https://prtimes.jp/main/html/rd/p/000001797.000129774.html
-エステティック・プレス「タキガワトレードフェア2026、9月8日に東京・台場で開催」: https://esthetic-press.com/post-4533/
-株式会社Karada Works(PR TIMES)「新宿・西新宿のドライヘッドスパ『La HEAD』が開業半年、来店者454名の利用データを公開」: https://prtimes.jp/main/html/rd/p/000000008.000174705.html
-理美容ニュース「ReFa『カールアイロン プロ+』に38mm・42mmを追加」: https://ribiyo-news.jp/?p=51477
-理美容ニュース「ReFa、振動機構を搭載したボディケアブラシ『BEAT BRUSH』を発売」: https://ribiyo-news.jp/?p=51467]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-09.mp3" length="1736640" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-09.mp3</guid>
-      <pubDate>Wed, 09 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>289</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
