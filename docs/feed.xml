@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:10:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:09:50 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,24 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月11日</title>
+      <description><![CDATA[業界全般・経営(開業動向) — 理美容所の開業は2年連続減少、2026年4〜6月は1,497件 / 業界全般・経営(労務・カスハラ) — カスハラ対策は全事業主の義務に、年末までに整えたい3つの体制 / 業界全般・経営(集客・インバウンド) — リザービアConnect、Googleビジネスプロフィールの英語投稿をAIで作成 / 美容室・理美容(フリーランス・IT) — フリーランス美容師専用の予約・カルテアプリ「Less& Hair」、月額3,000円の定額制 / 業界全般・経営(男性客動向) — 男性のアイビューティー市場は274億円で46.4パーセント増、ホットペッパービューティーアカデミーが15年の変遷を分析 / エステ(顧客管理・販促) — 年末年始は休眠顧客を呼び戻す好機、再来店を促す5つのステップ
+
+出典:
+理美容ニュース「理美容所の開業、2年連続減少 2026年4～6月は1,497件」: https://ribiyo-news.jp/?p=52415
+PR TIMES(Review)「理美容施設の開業数、全国一律ではない地域差が明らかに」: https://prtimes.jp/main/html/rd/p/000000114.000043858.html
+エステティック通信「エステサロンのカスタマーハラスメント対策｜義務化後の今、年末までに整えておきたい3つの体制」: https://www.esthe.news/management/64916
+PR TIMES(リザービア)「リザービアConnect、Googleビジネスプロフィールの英語の投稿文をAIで作る機能を追加」: https://prtimes.jp/main/html/rd/p/000000031.000035976.html
+PR TIMES(レスアンド)「フリーランス美容師専用 予約・カルテ管理アプリ『Less& Hair』提供開始」: https://prtimes.jp/main/html/rd/p/000000002.000195180.html
+ホットペッパービューティーアカデミー「男性美容はどう進化？データから見る15年の変遷」: https://hba.beauty.hotpepper.jp/search/column/c_hair/84447/
+エステティック通信「休眠顧客の掘り起こし5ステップ｜エステサロンが年末年始に再来店を促す方法」: https://www.esthe.news/management/64726]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-11.mp3" length="2129040" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>354</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月10日</title>
       <description><![CDATA[業界全般・経営(情報セキュリティ) — ビューティガレージに不正アクセス、顧客情報77万5,725件が流出 / 業界全般・経営(消費動向) — 10月の家計調査、理美容関連の支出は前年比で伸び悩み / 業界全般・経営(市場動向) — 美容医療を提供するクリニックは全国9,073院、ETANA調査 / 業界全般・経営(税制) — 青色申告特別控除は最大75万円、少額減価償却は40万円未満へ拡大案 / 美容室・理美容(技術・ブランディング) — 「カミカリスマ2027」に新設のパーマ部門、初代ゴールドは4名 / ネイル(新規出店・業態) — 全2席・定額制の大人向けネイルサロン「towanoma」が東日本橋に開業
@@ -1518,22 +1536,6 @@ Daily&Co.(PR TIMES)「指先から彩る、私だけのロマンティックな�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-12.mp3</guid>
       <pubDate>Sat, 12 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>248</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月11日</title>
-      <description><![CDATA[業界全般・経営(法規制・人件費) — 2026年度最低賃金、全国加重平均1177円で決定へ / 美容室・理美容(業界プロジェクト) — ウェザーニューズ・貝印・シャープ、「静電気オフプロジェクト」発足 / エステ(業界団体・教育) — 日本エステティック協会、高校生向け「出前授業」プログラムを開始 / ヘッドスパ・リラクゼーション — ヘッドコンシェルジュ、代官山店で直営21店舗目に / 美容室・理美容(経営・ブランド承継) — 「フェリーエスト」、創業者の娘がディレクションする3店舗目をリニューアル
-
-出典:
-補助金ポータル/日本経済新聞ほか「最低賃金はいくら?【2026年最新】47都道府県一覧・全国平均1,177円・引上額・発効日」: https://hojyokin-portal.jp/columns/saitei_chingin
-理美容ニュース「静電気から髪を守る『静電気オフプロジェクト』が発足」: https://ribiyo-news.jp/?p=51510
-理美容ニュース「日本エステティック業協会、高校生向け『出前授業』プログラムを開始」: https://ribiyo-news.jp/?p=51506
-ヘッドコンシェルジュ株式会社(PR TIMES)「ヘッドコンシェルジュが21店舗目となる『代官山店』を9月21日(月)にオープン!」: https://prtimes.jp/main/html/rd/p/000000076.000043555.html
-ビュートピア(Beautopia)「豪華なのにミニマル! 新井椎己ディレクション3店舗目は白と大理石の『フェリーエスト』」: https://www.beautopia.jp/216177/]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-11.mp3" length="1681344" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-11.mp3</guid>
-      <pubDate>Fri, 11 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>280</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
