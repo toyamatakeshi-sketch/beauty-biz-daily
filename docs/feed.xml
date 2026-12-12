@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:09:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:08:28 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月13日</title>
+      <description><![CDATA[業界全般・経営(大手企業動向) — ビューティガレージ上期は売上11.3%増、ただし店舗設計は2割減 / アイビューティー(フランチャイズ) — メンズ眉毛サロン「M'sアイブロウ」が全国16店舗に、FC加盟店を募集 / アイビューティー(人材・新業態) — Agu.グループとICHIGO氏が新アイサロン「LiA」、正社員雇用を軸に100店舗目標 / ヘッドスパ・ヘアケア(研究) — ミドル世代女性の「頭皮臭」、嗅いだ側の交感神経と脳に負荷 / ネイル(顧客動向) — 冬の爪割れ経験は72.3%、爪まで保湿する人は23.7%にとどまる / エステ(季節需要・接客) — 成人式の前撮りシーズン、フェイシャル予約は日程から逆算を
+
+出典:
+理美容ニュース「ビューティガレージ、上期売上高11.3%増の204億円 経常利益は67.3%増」: https://ribiyo-news.jp/?p=52401
+PR TIMES(M'sアイブロウ)「メンズ眉毛サロン『M'sアイブロウ』、神戸三宮店をオープンし関西11店舗・全国16店舗に」: https://prtimes.jp/main/html/rd/p/000000002.000192251.html
+ホットペッパービューティーアカデミー「Agu.グループ×ICHIGO氏が事業提携。新アイサロン『LiA』始動」: https://hba.beauty.hotpepper.jp/check/84038/
+理美容ニュース「ミドル世代女性の『頭皮臭』が脳と自律神経に与える負荷を解明」: https://ribiyo-news.jp/?p=52423
+PR TIMES(医療法人社団鉄結会)「冬の爪トラブル調査:72.3%が爪割れ経験、ハンドクリームを爪まで塗る人はわずか23.7%」: https://prtimes.jp/main/html/rd/p/000000332.000056499.html
+エステティック通信「成人式の『前撮り』シーズン｜フェイシャルの予約が増える1〜2週間前の接客とカウンセリングの組み立て方」: https://www.esthe.news/salonwork/64831]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-13.mp3" length="2075472" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-13.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>345</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月12日</title>
       <description><![CDATA[業界全般・経営(消費者トラブル) — 美容医療の相談は高水準、「説明不足」「契約を急かす」が典型例 / 業界全般・経営(大手企業動向) — ヘアアイロンのKINUJOがスキンケアに参入、美顔器とIPL光美容器を発売 / 業界全般・経営(大手企業動向) — 丸紅が米ヘアケアブランド「キッチュ」を子会社化、美容事業を拡大 / 業界全般・経営(集客) — 年末年始の休業告知は「Googleの特別営業時間」と「LINE公式」の2本立てで / エステ(販促・年始企画) — 福袋・初売りは「12月中頃までに骨格を」、価格帯を3つに分けて設計 / エステ(衛生管理・労務) — インフルエンザが6週連続増加、予約時の体調確認とスタッフの出勤基準を / 美容室・理美容(顧客理解) — ダリヤ「白髪川柳」年間グランプリは「白髪染め 後ろ姿も 前向きに」
@@ -1523,22 +1540,6 @@ i-stylistプロジェクト公式サイト/理美容ニュース「美・プラ�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-14.mp3</guid>
       <pubDate>Mon, 14 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>312</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月13日</title>
-      <description><![CDATA[業界全般・経営(倒産) — 仙台の美容室運営会社、客数減少止まらず破産 / 美容室・理美容(新業態・店販) — ミルボン発「スマートサロン」、栃木・鹿沼に新業態出店 / 美容室・理美容(マーケティング) — b-ex、光で色の表情を描くヘアカラー訴求ムービーを公開 / ネイル(季節メニュー) — ダッシングディバ、大人向けハロウィンネイル全11種を全国25店舗で提供 / 業界全般・経営(展示会) — 24年続いた「ダイエット&ビューティフェア」終了、後継の新展示会が今月末開幕
-
-出典:
-JC-NET「【仙台】(株)plus ing／破産手続き開始決定 美容室関連事業」: https://n-seikei.jp/2026/09/plus-ing.html
-有限会社ViVid(PR TIMES)「栃木・鹿沼に9/14オープン！ ケア商品を"試して選べる"美容室『VIVID Noa Smart Salon』。」: https://prtimes.jp/main/html/rd/p/000000001.000190534.html
-理美容ニュース「b-ex、『KIRATERA』の色の表情を光で描くクリエイティブムービー公開」: https://ribiyo-news.jp/?p=51524
-ヒューマンホールディングス株式会社(PR TIMES)「ダッシングディバ『ハロウィンネイルコレクション』全11種を2026年9月12日(土)より全国25店舗で提供開始」: https://prtimes.jp/main/html/rd/p/000002165.000005089.html
-ビュートピア(Beautopia)「【9/30~10/2】機能性コスメと美容テクノロジーが集結『BEYOND BEAUTY TOKYO 2026』初開催」: https://www.beautopia.jp/195463/]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-13.mp3" length="1541232" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-13.mp3</guid>
-      <pubDate>Sun, 13 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>256</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
