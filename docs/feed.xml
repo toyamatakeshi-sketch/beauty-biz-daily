@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:08:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:11:47 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月14日</title>
+      <description><![CDATA[美容室・理美容(男性市場・多店舗展開) — メンズ専門美容室「L-MARK」が全国36店舗に、12月だけで8店舗を出店 / エステ(設備投資) — 業務用美容機器、約7割が「10%高くてもサポート充実のメーカーを選びたい」 / 美容室・理美容(技術・業界動向) — カミカリスマ2027で「パーマ部門」が新設、初代ゴールドに4名 / ネイル(新規開業・価格設計) — 東日本橋に大人向けネイルサロン「towanoma」、定額3プランで2席の小規模運営 / 美容室・理美容(顧客定着) — 美容師への手紙、ポップアップで804通 「なんとなく失客」を防ぐ試み / 美容室・理美容(地域貢献) — 沼津の86歳理容師、留置場での調髪15年で県警本部長から感謝状
+
+出典:
+PR TIMES(株式会社L-MARK)「【全国36店舗目】メンズ専門美容室『L-MARK』が横浜に初進出！」: https://prtimes.jp/main/html/rd/p/000000014.000152391.html
+PR TIMES(株式会社レディーバード)「約7割が『高くてもサポート充実のメーカーを選びたい』と回答！」: https://prtimes.jp/main/html/rd/p/000000014.000175468.html
+ビュートピア「【カミカリスマ2027】新設のパーマ部門、初代ゴールド美容師に4名が輝く」: https://www.beautopia.jp/224548/
+PR TIMES(蒼樹株式会社)「大人のためのネイルサロン『towanoma(トワノマ)』が2026年12月9日にグランドオープン」: https://prtimes.jp/main/html/rd/p/000000040.000044979.html
+PR TIMES(株式会社髪にドラマを)「代官山T-SITEで預かった804通の『美容師への手紙』」: https://prtimes.jp/main/html/rd/p/000000022.000168683.html
+理美容ニュース「沼津の86歳理容師、留置場での調髪活動に県警本部長から感謝状」: https://ribiyo-news.jp/?p=52426]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-14.mp3" length="2224656" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-14.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>370</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月13日</title>
       <description><![CDATA[業界全般・経営(大手企業動向) — ビューティガレージ上期は売上11.3%増、ただし店舗設計は2割減 / アイビューティー(フランチャイズ) — メンズ眉毛サロン「M'sアイブロウ」が全国16店舗に、FC加盟店を募集 / アイビューティー(人材・新業態) — Agu.グループとICHIGO氏が新アイサロン「LiA」、正社員雇用を軸に100店舗目標 / ヘッドスパ・ヘアケア(研究) — ミドル世代女性の「頭皮臭」、嗅いだ側の交感神経と脳に負荷 / ネイル(顧客動向) — 冬の爪割れ経験は72.3%、爪まで保湿する人は23.7%にとどまる / エステ(季節需要・接客) — 成人式の前撮りシーズン、フェイシャル予約は日程から逆算を
@@ -1523,23 +1540,6 @@ WellBe株式会社のプレスリリース(PR TIMES): https://prtimes.jp/main/ht
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-15.mp3</guid>
       <pubDate>Tue, 15 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>246</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月14日</title>
-      <description><![CDATA[業界全般・経営(決算) — ビューティーガレージ、2027年3月期第1四半期は営業利益98.4パーセント増 / 美容室・理美容(新市場・メンズ美容) — 美・プラザ協同組合、男性美容特化の「i-stylistプロジェクト」始動 / 美容室・理美容(製品・カラー) — ミルボン、新サロン専売カラーブランド「PRETOWA」を発売 / ヘッドスパ・リラクゼーション — 西新宿の没入型ドライヘッドスパ「La HEAD」、開業半年で来店454人のデータ公開 / エステ(消費者調査) — 「通うならエステより鍼灸院」62パーセント、和美茶美が意識調査 / 美容室・理美容(教育・資格) — 日本毛髪科学協会、毛髪診断士認定講習会を11月東京・12月大阪で開催
-
-出典:
-ビュートピア(Beautopia)「ビューティガレージ1Q　売上高が13.7％増の102億円」: https://www.beautopia.jp/218292/
-i-stylistプロジェクト公式サイト/理美容ニュース「美・プラザ協同組合、男性美容の『i-stylist プロジェクト』を始動」: https://ribiyo-news.jp/?p=51530
-ミルボン「PRETOWA」公式サイト/理美容ニュース「ミルボン、新サロンカラーブランド『PRETOWA』を発売」: https://ribiyo-news.jp/?p=51516
-株式会社Karada Works(PR TIMES)「新宿・西新宿のドライヘッドスパ『La HEAD』が開業半年、来店者454名の利用データを公開」: https://prtimes.jp/main/html/rd/p/000000008.000174705.html
-株式会社和美茶美(PR TIMES)「エステサロンと鍼灸院、美容のケアで通うならどちらに興味がある？」: https://prtimes.jp/main/html/rd/p/000000020.000184635.html
-理美容ニュース「毛髪診断士認定講習会、11月東京・12月大阪で開催」: https://ribiyo-news.jp/?p=51528]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-14.mp3" length="1877184" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-14.mp3</guid>
-      <pubDate>Mon, 14 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>312</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
