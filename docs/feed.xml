@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:11:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:09:20 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月15日</title>
+      <description><![CDATA[業界全般・経営(大手企業動向) — SCAT通期は売上2.1%減、美容ICT事業の利益が81%減 / エステ(販売・人材育成) — エスグラ北海道支部が「回数券提案のリアル」勉強会、20名が参加 / 美容室・理美容(トレンド・メニュー戦略) — 2027年のヘアトレンドは「ナチュラルリュクス」、カギは再現性 / 業界全般・経営(独立開業・フランチャイズ) — FC80ブランドの4割が「未経験OK」、美容・リラクゼーション系は26ブランド / エステ(新規出店・専門特化) — シミケア専門店「SAKURA」が東京初出店、累計施術2万7,000回超 / アイビューティー(新製品・店販) — まつげ用「ハピ キープリフト コーティング」に新色2色、サロン向け特典も
+
+出典:
+ビュートピア「SCAT通期 売上高が2.1%減の25億円、営業利益は40.8%減の1億円」: https://www.beautopia.jp/225150/
+PR TIMES(一般社団法人エステティックグランプリ)「エステティックグランプリ北海道支部が20名参加の勉強会を開催」: https://prtimes.jp/main/html/rd/p/000000040.000045389.html
+理美容ニュース「【2027年ヘアトレンド予測】時代は「ナチュラルリュクス」へ」: https://ribiyo-news.jp/?p=52432
+PR TIMES(株式会社ウィズモー)「開業ジャパン、掲載80ブランドの募集条件を調査」: https://prtimes.jp/main/html/rd/p/000000039.000170307.html
+PR TIMES(株式会社SAKURA beauty)「シミケア専門店SAKURA、12月に世田谷・桜新町店をグランドオープン」: https://prtimes.jp/main/html/rd/p/000000005.000154789.html
+PR TIMES(HISTORIC株式会社)「ハピ キープリフト コーティングからニュアンスカラー2色が新登場」: https://prtimes.jp/main/html/rd/p/000000079.000031205.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-15.mp3" length="2194128" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-15.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>365</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月14日</title>
       <description><![CDATA[美容室・理美容(男性市場・多店舗展開) — メンズ専門美容室「L-MARK」が全国36店舗に、12月だけで8店舗を出店 / エステ(設備投資) — 業務用美容機器、約7割が「10%高くてもサポート充実のメーカーを選びたい」 / 美容室・理美容(技術・業界動向) — カミカリスマ2027で「パーマ部門」が新設、初代ゴールドに4名 / ネイル(新規開業・価格設計) — 東日本橋に大人向けネイルサロン「towanoma」、定額3プランで2席の小規模運営 / 美容室・理美容(顧客定着) — 美容師への手紙、ポップアップで804通 「なんとなく失客」を防ぐ試み / 美容室・理美容(地域貢献) — 沼津の86歳理容師、留置場での調髪15年で県警本部長から感謝状
@@ -1524,22 +1541,6 @@ WellBe株式会社のプレスリリース(PR TIMES): https://prtimes.jp/main/ht
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-16.mp3</guid>
       <pubDate>Wed, 16 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>272</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月15日</title>
-      <description><![CDATA[業界全般・経営(決算) — AB&Company第3四半期、直営サロン好調で営業利益57.7パーセント増 / 業界全般・経営(決算) — アクシージア通期決算、営業損益が赤字に転落 / エステ(サービス品質) — エステティックグランプリ、全国357サロンで「顧客満足サロン」モニター調査へ / 美容室・理美容(IT・経営支援) — 美容室向けITソリューションのSCAT、第3四半期は減収減益 / 業界全般・経営(法規制・人件費) — 来月から最低賃金引き上げ、全国加重平均1177円に
-
-出典:
-ビュートピア(Beautopia)「AB＆Company3Q　売上高が16.8％増の165億円、営業利益は57.7％増の20億円」: https://www.beautopia.jp/218553/
-ビュートピア(Beautopia)「アクシージア通期　売上高が0.1％減の134億円、営業損失は1億円」: https://www.beautopia.jp/218551/
-エステティックグランプリ(PR TIMES)「全国357サロンが『お客様の声』から接客を見直す　エステティックグランプリ、第17回顧客満足サロン部門のモニター調査へ」: https://prtimes.jp/main/html/rd/p/000000010.000045389.html
-ビュートピア(Beautopia)「SCAT3Q　売上高が1.2%減の19億円、営業利益は13.4％減の1億円」: https://www.beautopia.jp/218534/
-厚生労働省「令和8年度地域別最低賃金額改定の目安について」: https://www.mhlw.go.jp/stf/newpage_74920.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-15.mp3" length="1481328" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-15.mp3</guid>
-      <pubDate>Tue, 15 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>246</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
