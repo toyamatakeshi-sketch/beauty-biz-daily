@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:09:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:12:10 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月16日</title>
+      <description><![CDATA[業界全般・経営(大手企業動向) — 「Agu.」のAB&Company、通期売上16.8%増・営業利益66.2%増 / 美容室・理美容(人材・採用) — 休眠美容師の復職支援「HAREBI」開始、最長14日間の有給研修 / 業界全般・経営(インバウンド・予約システム) — 訪日客向け予約「SAKURA Beauty Bookings」が「かんざし」と連携 / エステ(集客・AI検索) — 「AIに紹介されるエステ」の4割前後はマップ上位20店の外から / ヘッドスパ・リラクゼーション(M&A・ホテルスパ) — 野村不動産ホテルズ、ヴィセラ・ジャパンのサロン事業を吸収分割で承継 / ネイル(SNS集客・人材育成) — ネイリスト向け「SNS動画制作セミナー」に延べ35名、マグネットネイルを動画で伝える
+
+出典:
+ビュートピア「AB&Company通期 売上高が16.8%増の226億円、営業利益は66.2%増の27億円」: https://www.beautopia.jp/225326/
+理美容ニュース「最長14日間の有給研修で復職支援 美容師向け『HAREBI』開始」: https://ribiyo-news.jp/?p=52445
+PR TIMES(+81株式会社)「訪日外国人向け美容サロン予約サービス『SAKURA Beauty Bookings』、予約一元管理サービス『かんざし』との連携を開始」: https://prtimes.jp/main/html/rd/p/000000004.000175857.html
+PR TIMES(株式会社トリニアス)「【LLMO prime調べ】『AIに紹介されるエステサロン』の実測調査を発表」: https://prtimes.jp/main/html/rd/p/000000048.000096030.html
+PR TIMES(ヴィセラ・ジャパン株式会社)「吸収分割による事業承継に関するお知らせ」: https://prtimes.jp/main/html/rd/p/000000064.000080570.html
+PR TIMES(株式会社ピー・エス・インターナショナル)「【開催レポート】マグネットネイルの魅力をショート動画で発信!『ネイリストのためのSNS動画制作 2Daysセミナー』をオンライン開催」: https://prtimes.jp/main/html/rd/p/000000212.000005458.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-16.mp3" length="2085552" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>347</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月15日</title>
       <description><![CDATA[業界全般・経営(大手企業動向) — SCAT通期は売上2.1%減、美容ICT事業の利益が81%減 / エステ(販売・人材育成) — エスグラ北海道支部が「回数券提案のリアル」勉強会、20名が参加 / 美容室・理美容(トレンド・メニュー戦略) — 2027年のヘアトレンドは「ナチュラルリュクス」、カギは再現性 / 業界全般・経営(独立開業・フランチャイズ) — FC80ブランドの4割が「未経験OK」、美容・リラクゼーション系は26ブランド / エステ(新規出店・専門特化) — シミケア専門店「SAKURA」が東京初出店、累計施術2万7,000回超 / アイビューティー(新製品・店販) — まつげ用「ハピ キープリフト コーティング」に新色2色、サロン向け特典も
@@ -1524,23 +1541,6 @@ IK Holdings(PR TIMES)「AROMATICA×OZmall ローズマリーヘッドスパ コ�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-17.mp3</guid>
       <pubDate>Thu, 17 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>278</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月16日</title>
-      <description><![CDATA[業界全般・経営(市場動向) — 理容業・美容業、7月の活動指数は共に上昇も力強さ欠く / 業界全般・経営(スタートアップ・インバウンド) — WellBe、訪日客向け美容予約プラットフォームで5500万円調達 / 美容室・理美容(DX・生成AI) — 「SALOMATE」10月始動、生成AIがサロンの発信を代行 / ヘッドスパ・リラクゼーション — ヘッドコンシェルジュ、21店舗目「代官山店」を9月21日開業 / ネイル(新規出店) — スパネイル、自由が丘の新商業施設に出店 / 業界全般・経営(人材育成) — 技能五輪国際大会、美容・理容・エステの日本代表が上海へ
-
-出典:
-理美容ニュース: https://ribiyo-news.jp/?p=51542
-WellBe株式会社のプレスリリース(PR TIMES): https://prtimes.jp/main/html/rd/p/000000010.000129788.html
-理美容ニュース: https://ribiyo-news.jp/?p=51536
-ヘッドコンシェルジュ株式会社のプレスリリース(PR TIMES): https://prtimes.jp/main/html/rd/p/000000076.000043555.html
-株式会社ノンストレスのプレスリリース(PR TIMES): https://prtimes.jp/main/html/rd/p/000000144.000014917.html
-理美容ニュース: https://ribiyo-news.jp/?p=51546]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-16.mp3" length="1636560" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-16.mp3</guid>
-      <pubDate>Wed, 16 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>272</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
