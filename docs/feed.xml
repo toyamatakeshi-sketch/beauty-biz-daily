@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:12:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:09:06 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,23 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月17日</title>
+      <description><![CDATA[業界全般・経営(業界団体・政策) — 「日本ビューティ振興会」が発足、J-Beautyを官民一体で推進 / 美容室・理美容(顧客定着・データ) — 美容室の平均来店間隔は59.2日、8割超が90日以内に再来店 / 業界全般・経営(市場統計) — 理美容業の活動指数、10月は回復も総合指数を下回る / アイビューティー・エステ(男性市場) — 男性のアイビューティー市場は274億円、前年比46.4%増 / エステ(店販・新製品) — ReFa、エステサロン専売のスリミングパンツを2027年2月発売 / ネイル(顧客ニーズ・調査) — 大人女性の好きなネイルは「キラキラ・華やか系」が48.2%で最多
+
+出典:
+ビュートピア「日本ビューティ振興会が発足 J-Beautyを官民一体で全力推進」: https://www.beautopia.jp/225400/
+PR TIMES(株式会社リザービア)「美容室のお客様の来店間隔は平均59.2日」: https://prtimes.jp/main/html/rd/p/000000034.000035976.html
+理美容ニュース「理美容業の活動指数、10月は回復も総合指数を下回る」: https://ribiyo-news.jp/?p=52465
+ホットペッパービューティーアカデミー「男性美容の15年 いまどこまで進化?」: https://hba.beauty.hotpepper.jp/search/column/c_hair/84447/
+理美容ニュース「ReFa、エステサロン専売のスリミングパンツを発売 VITALTECH®を採用」: https://ribiyo-news.jp/?p=52459
+PR TIMES(株式会社スピカ)「好きなネイルは『キラキラ・華やか系』が48.2%、普段のデザインでも最多に。」: https://prtimes.jp/main/html/rd/p/000000062.000012517.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-17.mp3" length="2208528" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>368</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月16日</title>
       <description><![CDATA[業界全般・経営(大手企業動向) — 「Agu.」のAB&Company、通期売上16.8%増・営業利益66.2%増 / 美容室・理美容(人材・採用) — 休眠美容師の復職支援「HAREBI」開始、最長14日間の有給研修 / 業界全般・経営(インバウンド・予約システム) — 訪日客向け予約「SAKURA Beauty Bookings」が「かんざし」と連携 / エステ(集客・AI検索) — 「AIに紹介されるエステ」の4割前後はマップ上位20店の外から / ヘッドスパ・リラクゼーション(M&A・ホテルスパ) — 野村不動産ホテルズ、ヴィセラ・ジャパンのサロン事業を吸収分割で承継 / ネイル(SNS集客・人材育成) — ネイリスト向け「SNS動画制作セミナー」に延べ35名、マグネットネイルを動画で伝える
@@ -1525,22 +1542,6 @@ IK Holdings(PR TIMES)「AROMATICA×OZmall ローズマリーヘッドスパ コ�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-18.mp3</guid>
       <pubDate>Fri, 18 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>254</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月17日</title>
-      <description><![CDATA[業界全般・経営(人材・賃金) — 美容・エステ職の平均時給1448円、前年比27.2パーセント増 / 業界全般・経営(人材育成・社会貢献) — 「国境なき美容師団」、カンボジアでヘアカットとキャリア教育 / 美容室・理美容(技術コンテスト・人材) — 若手理美容師の祭典「STACON 2026」、10月5日に渋谷で開催 / 美容室・理美容(フランチャイズ・新業態) — 白髪ケア特化の予約制サロン「Grow-llenge川口店」、9月17日オープン / アイビューティー(まつげ・眉) — 20代以下女性の44パーセントが眉サロンを経験、JULIA IVYが意識調査
-
-出典:
-理美容ニュース「『エステ・理美容』の平均時給1448円、前年同月比27.2％上昇」: https://ribiyo-news.jp/?p=51552
-理美容ニュース「『国境なき美容師団』、カンボジアでヘアカットとキャリア教育」: https://ribiyo-news.jp/?p=51554
-理美容ニュース「"かっこいい"を、渋谷から。若手理美容師が技術と感性を競う『STACON 2026』」: https://ribiyo-news.jp/?p=51556
-株式会社アルテジェネシス(PR TIMES)「美容室 Grow-llenge minanoba 川口店が9月17日（木）オープン」: https://prtimes.jp/main/html/rd/p/000000389.000049680.html
-株式会社JULIA IVY(PR TIMES)「【2026年下半期 眉毛トレンド調査】ついに20代以下女性の約2人に1人が眉毛サロンを経験。男性も約4人に1人に。」: https://prtimes.jp/main/html/rd/p/000000074.000084130.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-17.mp3" length="1668816" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-17.mp3</guid>
-      <pubDate>Thu, 17 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>278</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
