@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:10:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:11:42 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,25 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月19日</title>
+      <description><![CDATA[業界全般・経営(市場調査) — 美容センサス2026年下期、30代男性の美容購入率が全22品目で上昇 / エステ(法規制・美容医療) — 再生医療の死亡事案受け、政府が報告義務の強化を検討 / 美容室・理美容(AI活用) — 美容師・美容学生の83%が月1回以上AIを仕事に活用 / 美容室・理美容(人材・組織づくり) — 約390店舗の「Ash」、スタッフ約950名が集う社内アワードを開催 / エステ(カウンセリング・機器導入) — AI肌解析機「KANRY」、1〜11月の導入台数が130台に拡大 / ヘッドスパ・リラクゼーション(複合業態) — ドライヘッドスパ店に併設、星空の完全個室よもぎ蒸しサロンが南流山に / アイビューティー・ネイル(仕入れ) — HISTORIC、まつエク・ジェル等のサロン向け商材を最大50%オフ
+
+出典:
+理美容ニュース「美容センサス2026年下期、30代男性の美容購入率が上昇」: https://ribiyo-news.jp/?p=52487
+ホットペッパービューティーアカデミー「美容医療編/美容センサス2026年下期」: https://hba.beauty.hotpepper.jp/search/census/2026-2nd-half/84479/
+ビューティーポピア「再生医療で死亡事案も発生!? 政府が対応強化を検討」: https://www.beautopia.jp/223470/
+ビューティーニュースジャパン「美容師・美容学生の83%が月1回以上AIを仕事に活用」: https://beautynewsjapan.com/archives/2989
+PR TIMES「美容室 Ash、約950名が集う社内アワード『Ash パーティー2026』を開催」: https://prtimes.jp/main/html/rd/p/000000413.000049680.html
+PR TIMES「AI肌診断機『KANRY』の導入台数が前年比250%以上UP」: https://prtimes.jp/main/html/rd/p/000000020.000185317.html
+PR TIMES「女性専用の完全個室サロン『星空よもぎ蒸し ヨモソラ』が南流山駅徒歩1分にオープン」: https://prtimes.jp/main/html/rd/p/000000007.000158095.html
+PR TIMES「HISTORIC年末SALEを12月18日(金)より開催」: https://prtimes.jp/main/html/rd/p/000000082.000031205.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-19.mp3" length="2376000" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>396</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月18日</title>
       <description><![CDATA[業界全般・経営(人材・養成施設) — 美容科の入学者が2万1,910人、専門課程54学科で初の首位に / 業界全般・経営(人材・定着) — 美容科卒業者1万6,706人、関係分野への就職率は89.3% / ヘッドスパ・リラクゼーション(人材・多店舗展開) — 理学療法士が手がけるドライヘッドスパ「ガチスパ」、10店舗展開へ育成体制 / エステ(商材選定・導入判断) — b-models、エステサロン向け「業務用ピーリング 選び方ガイド」を無料公開 / ネイル(新業態・客層拡大) — 「飾る」から「育てる」へ、地爪ケア専門サロンが岩手県に初出店
@@ -1525,22 +1544,6 @@ STRAIGHT PRESS「リラクゼーション×美容の本格ヘッドスパ専門�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-20.mp3</guid>
       <pubDate>Sun, 20 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>246</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月19日</title>
-      <description><![CDATA[業界全般・経営(事業承継) — 宮内庁御用達3代、老舗理容室「大場」が144年の歴史に幕 / 美容室・理美容(多店舗展開) — 業界No.1店舗数のヘアカラー専門店「fufu」、西荻窪に新店 / エステ(人材育成・経営交流) — エスグラ中四国支部、岡山・今治でサロン経営者の交流会 / ヘッドスパ・リラクゼーション(コラボ企画) — 韓国発「AROMATICA」×OZmall、20店舗でローズマリーヘッドスパ / 美容室・理美容(物販・客単価) — 美容室TAYA、秋冬限定ヘアケア発売で店販強化
-
-出典:
-倒産情報-JC-NET「【倒産企業続報】1882年創業「OHBA」運営の大場が破産 3代にわたり皇室の御理髪掛」: https://n-seikei.jp/2026/09/post-121792.html
-株式会社Fast Beauty(PR TIMES)「業界NO.1の店舗数*ヘアカラー専門店fufu、2026年9月17日(木)西荻窪駅前店（東京都杉並区）をオープン！」: https://prtimes.jp/main/html/rd/p/000000125.000016863.html
-一般社団法人エステティックグランプリ(PR TIMES)「"共に学び、共に成長し、共に輝く"を地域から。エスグラ中四国支部、岡山・今治でサロン経営者らの交流・勉強会を開催」: https://prtimes.jp/main/html/rd/p/000000013.000045389.html
-IK Holdings(PR TIMES)「AROMATICA×OZmall ローズマリーヘッドスパ コラボ企画」: https://prtimes.jp/main/html/rd/p/000000475.000016153.html
-株式会社田谷(PR TIMES)「【美容室TAYA】秋冬限定ヘアケアシリーズ「Moist＆Color」2026年9月18日(金)より販売開始」: https://prtimes.jp/main/html/rd/p/000000103.000046865.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-19.mp3" length="1620720" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-19.mp3</guid>
-      <pubDate>Sat, 19 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>270</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
