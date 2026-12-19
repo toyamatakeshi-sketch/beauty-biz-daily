@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:11:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:08:43 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,24 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月20日</title>
+      <description><![CDATA[業界全般・経営(物価・価格設定) — 11月CPI、理美容サービスは1%台の上昇にとどまり物価全体との差が拡大 / 業界全般・経営(予約データ) — 稼働率は理容室78%、エステ42%、リザービアが業種別の「予約カレンダーの数字」を公開 / エステ(商材導入) — 業務用ピーリング「ダクトピール」、取扱サロンが800店舗を突破 / 業界全般・経営(大手企業動向) — 資生堂、2027年は「サンケア」と「大人毛穴」に注力 / 美容室・理美容(メンズ・多店舗展開) — メンズバーバー「Ruff cutters」が横浜に初出店、6店舗目 / 美容室・理美容(人件費・経営) — 「最低賃金1,500円時代の美容室経営」無料オンラインセミナー、1月14日開催
+
+出典:
+理美容ニュース「理美容関連指数、物価全体との上昇率の差が拡大 <2026年11月CPI>」: https://ribiyo-news.jp/?p=52493
+理美容ニュース「2026年11月の美容系料金、エステは都市間の価格差が大きい」: https://ribiyo-news.jp/?p=52497
+PR TIMES「サロンの予約カレンダーに眠る3つの数字」: https://prtimes.jp/main/html/rd/p/000000038.000035976.html
+PR TIMES「第5世代ピーリング『ダクトピール』、取扱サロンが800店舗を突破」: https://prtimes.jp/main/html/rd/p/000000019.000185317.html
+ビューティーニュースジャパン「資生堂、2027年はサンケアと毛穴ケアに注力」: https://beautynewsjapan.com/archives/2933
+PR TIMES「メンズバーバー『Ruff cutters』が横浜に初出店」: https://prtimes.jp/main/html/rd/p/000000003.000171758.html
+ビューティーニュースジャパン「『最低賃金1,500円時代の美容室経営』無料セミナー、1月14日にオンライン開催」: https://beautynewsjapan.com/archives/2960]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-20.mp3" length="2086128" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>347</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月19日</title>
       <description><![CDATA[業界全般・経営(市場調査) — 美容センサス2026年下期、30代男性の美容購入率が全22品目で上昇 / エステ(法規制・美容医療) — 再生医療の死亡事案受け、政府が報告義務の強化を検討 / 美容室・理美容(AI活用) — 美容師・美容学生の83%が月1回以上AIを仕事に活用 / 美容室・理美容(人材・組織づくり) — 約390店舗の「Ash」、スタッフ約950名が集う社内アワードを開催 / エステ(カウンセリング・機器導入) — AI肌解析機「KANRY」、1〜11月の導入台数が130台に拡大 / ヘッドスパ・リラクゼーション(複合業態) — ドライヘッドスパ店に併設、星空の完全個室よもぎ蒸しサロンが南流山に / アイビューティー・ネイル(仕入れ) — HISTORIC、まつエク・ジェル等のサロン向け商材を最大50%オフ
@@ -1528,22 +1546,6 @@ WellBe株式会社(PR TIMES)「訪日外国人と日本の美容・ウェルネ�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-21.mp3</guid>
       <pubDate>Mon, 21 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>288</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月20日</title>
-      <description><![CDATA[業界全般・経営(物価統計) — 美容サービス価格、緩やかな上昇も総合指数には届かず〈2026年8月CPI〉 / 業界全般・経営(予約データ分析) — サロン業種で予約から来店までの日数に最大10倍差、リザービアが7業種を分析 / 美容室・理美容(DX・AI) — 接客ノウハウをAIで言語化・標準化、KAKUCHOが「ガイドボックスサロン」提供開始 / ヘッドスパ・リラクゼーション(新規出店) — 「ヘッドコンシェルジュ代官山店」9月21日オープン、直営21店舗目 / ネイル(新規出店) — 「スパネイル自由が丘ミューズスクエア店」オープン、駅近立地で面的拡大
-
-出典:
-理美容ニュース「美容サービス、緩やかな上昇続くも総合指数に届かず ＜2026年8月CPI＞」: https://ribiyo-news.jp/?p=51577
-株式会社リザービア(PR TIMES)「サロン業種で予約から来店までの日数が10倍差 | 全国7業種・26週間の予約データ分析」: https://prtimes.jp/main/html/rd/p/000000008.000035976.html
-KAKUCHO株式会社(PR TIMES)「トップが辞めても、売れるやり方は店に残す。接客会話から"売れる理由"をAIが言語化するサロン向け「ガイドボックスサロン」を提供開始」: https://prtimes.jp/main/html/rd/p/000000050.000030345.html
-STRAIGHT PRESS「リラクゼーション×美容の本格ヘッドスパ専門店「ヘッドコンシェルジュ代官山店」OPEN」: https://straightpress.jp/20260915/1711797
-株式会社ノンストレス(PR TIMES)「「スパネイル 自由が丘ミューズスクエア店」9月17日（木）オープン」: https://prtimes.jp/main/html/rd/p/000000144.000014917.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-20.mp3" length="1477440" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-20.mp3</guid>
-      <pubDate>Sun, 20 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>246</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
