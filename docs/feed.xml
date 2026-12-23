@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:09:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:09:11 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,25 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月24日</title>
+      <description><![CDATA[業界全般・経営(情報セキュリティ) — ミルボン、「エデュケーションiD」で美容室情報など4万7,245件が漏えい / ヘッドスパ・リラクゼーションほか(予約データ) — Web予約で担当者が決まっている割合、美容室77.0%・リラクゼーション33.4% / 業界全般・経営(廃業・倒産) — 美容室の5年廃業率は23.0%、エステ・ネイル等を含む区分は41.7% / 業界全般・経営(男性市場) — メンズビューティー市場、2026年度は2.2%増の4,015億円の見込み / アイビューティー・美容室(トレンド) — 2027年の注目は「LEDマツエク」と「進化系レイヤーカット」 / 美容室・理美容(人材・組織づくり) — 離職率約2%の「Bond Story」、「美容サロンではなく人材育成会社」 / 美容室・理美容(大手サロン動向) — MINX、2027年1月1日付で原田賢司氏が社長に就任
+
+出典:
+理美容ニュース「ミルボン、委託先への不正アクセスで情報漏えい」: https://ribiyo-news.jp/?p=52523
+PR TIMES「Web予約で担当スタッフを決める割合、美容室77.0%・リラクゼーション33.4%」: https://prtimes.jp/main/html/rd/p/000000035.000035976.html
+SALES KNOCK「美容室・サロンの廃業率は5年で2割」: https://stream-data.co.jp/media/hair-salon-closure-rate/
+ビューティーニュースジャパン「美容室の廃業率は5年で23%、『3年で9割』は誤解」: https://beautynewsjapan.com/archives/3084
+矢野経済研究所「2026 メンズビューティーマーケット」: https://www.yano.co.jp/market_reports/C68116700
+ホットペッパービューティーアカデミー「2027年、美容はどう変わる? 注目の美容トレンド10選【前編】」: https://hba.beauty.hotpepper.jp/search/column/c_hair/84940/
+ホットペッパービューティーアカデミー「Bond Story 田嶋朝弥/美容サロンではなく、人材育成会社である。」: https://hba.beauty.hotpepper.jp/check/84888/
+MINX「社長交代・新役員就任のおしらせ」: https://minx-net.co.jp/it-news/971]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-24.mp3" length="2715120" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>452</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月23日</title>
       <description><![CDATA[業界全般・経営(予約データ) — 1月の来店予約、前月までに入るのは27.3%で12か月中最低 / アイビューティー(男性客・リピート) — メンズ眉毛サロン「マユクリア」、通う客の6割が月1回ペース / エステ(市場調査・異業種競合) — フィットネス施設内のセルフエステ、男性利用者の51.1%が利用 / 美容室・理美容(業界団体・人材) — 日本ビューティ振興会の理事ら、サロンへの期待と人材不足を語る / ヘッドスパ・リラクゼーション(自社予約・訪日客) — 専門店「ベルシュヴー」、創業20年で公式サイトを刷新 / アイビューティー(技術・生産性) — まつげエクステ技術「女神ラッシュ」、受講申込が100名を突破
@@ -1533,22 +1552,6 @@ TBCグループ株式会社(PR TIMES)「TBC自由が丘ミューズスクエア�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-25.mp3</guid>
       <pubDate>Fri, 25 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>265</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月24日</title>
-      <description><![CDATA[業界全般・経営(税制) — インボイス「2割特例」、2026年9月30日で終了 / 美容室・理美容(店販・新商品) — 田谷「TAYA」、秋冬限定ヘアケア「Moist&Color」を発売 / ヘッドスパ・リラクゼーション(新規出店) — ヘッドコンシェルジュ、直営21店舗目「代官山店」をオープン / ネイル(新規出店) — 「スパネイル」自由が丘ミューズスクエア店がオープン / アイビューティー(まつげ・眉) — 長い睫毛をカットする男性たち、海外の話題が目元デザインの重要性を示唆
-
-出典:
-経営革新等支援機関推進協議会「インボイス2割特例は2026年9月30日で終了｜10月以降の選択肢と顧問先対応チェックリスト」: https://fm-suishinkyogikai.jp/media/20077/
-株式会社田谷(PR TIMES)「【美容室TAYA】 秋冬限定ヘアケアシリーズ「Moist ＆ Color」2026年9月18日(金)より販売開始」: https://prtimes.jp/main/html/rd/p/000000103.000046865.html
-ヘッドコンシェルジュ(STRAIGHT PRESS)「リラクゼーション×美容の本格ヘッドスパ専門店「ヘッドコンシェルジュ代官山店」OPEN」: https://straightpress.jp/20260915/1711797
-株式会社ノンストレス(PR TIMES)「「スパネイル 自由が丘ミューズスクエア店」9月17日（木）オープン」: https://prtimes.jp/main/html/rd/p/000000144.000014917.html
-理美容ニュース「長い睫毛をカットする男性たち」: https://ribiyo-news.jp/?p=51591]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-24.mp3" length="1355040" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-24.mp3</guid>
-      <pubDate>Thu, 24 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>225</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
