@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:08:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:08:27 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,25 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月27日</title>
+      <description><![CDATA[業界全般・経営(税制改正) — 2027年度税制改正の大綱を閣議決定、飲食費の基準は1人1万2,000円以下へ / 美容室・理美容(予算・支援策) — 厚労省の2027年度予算、生活衛生関係営業向けは31%増の55億円 / アイビューティー(人材・働き方) — 眉毛サロン「i'm」など約150店舗のWIZ、ホワイト企業認定ゴールドを取得 / 業界全般・経営(消費者調査) — 見た目への自己投資は月平均2万4,820円、40代は眉・まつ毛ケアの満足度が35.7% / エステ(商材選定・リピート) — 業務用ピーリングの追加注文、1位は「ララピール」 b-modelsが自社の出荷を集計 / ネイル(AI検索・集客) — 小樽の146店をAIで調査、ネイルサロンは14店中12店が「おすすめ」に登場 / 美容室・理美容(開業・出店支援) — 開業支援の「B-OPEN」に集客マニアが加盟、物件契約前に集客見通しを分析
+
+出典:
+財務省「令和9年度税制改正の大綱の概要」: https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf
+理美容ニュース「厚労省、2027年度税制改正を発表」: https://ribiyo-news.jp/?p=52565
+理美容ニュース「厚労省2027年度予算、生活衛生関係営業に55億円」: https://ribiyo-news.jp/?p=52562
+PR TIMES「『i'mグループ』運営の株式会社WIZが『ホワイト企業認定』に新規認定」: https://prtimes.jp/main/html/rd/p/000000540.000039303.html
+PR TIMES「見た目への自己投資額はライフステージ・世代別でどう違う?」: https://prtimes.jp/main/html/rd/p/000000730.000018991.html
+PR TIMES「サロンの追加注文1位はLHA配合の業務用ピーリング『ララピール』」: https://prtimes.jp/main/html/rd/p/000000029.000185317.html
+PR TIMES「小樽の146店をChatGPTとGoogle AIで調査」: https://prtimes.jp/main/html/rd/p/000000007.000194807.html
+PR TIMES「B-OPENに集客マニア株式会社がフランチャイズ加盟」: https://prtimes.jp/main/html/rd/p/000000018.000046691.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-27.mp3" length="2387952" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>397</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月26日</title>
       <description><![CDATA[業界全般・経営(予約データ) — キャンセルの43.2%は来店の前日か当日以降、12月はキャンセル率16.1%で最も高い月 / 業界全般・経営(政策・規制) — J-Beauty政策セミナーに定員超の500名が申し込み、質問は規制緩和が最多 / 美容室・理美容(市場統計) — 2025年の染毛剤出荷、数量4.7%減・金額7.4%減 / ネイル(男性市場) — 男性のネイルサロン市場は203億円、4年で約2倍 最多メニューは「ケアのみ」 / アイビューティー(顧客調査) — メンズ眉毛サロン来店者の77.0%が「仕事面で変化を実感」 / エステ(検索トレンド) — 「小顔」が20〜50代女性の検索2位、10代では「肌管理」が28位に浮上 / ヘッドスパ・リラクゼーション(高単価業態) — 恵比寿の「S.P.A by SENSE OF HUMOUR」、開業前の支援は451万円に
@@ -1542,22 +1561,6 @@ PR TIMES(ヘアカラー専門店fufu)「業界NO.1の店舗数 ヘアカラー�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-28.mp3</guid>
       <pubDate>Mon, 28 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>225</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月27日</title>
-      <description><![CDATA[美容室・理美容(異業種進出・多角化) — リビアス、ペットサロン運営会社と提携しペットケア事業に参入 / 美容室・理美容(トレンド予測・メニュー戦略) — minimo調査、2026年秋冬ヘアトレンドは「重め」「深みカラー」 / エステ(業界団体・新体制) — エステティックグランプリ17期新体制始動、中村志帆氏が8代目理事長に / エステ・美容室共通(研究開発) — ポーラ化成工業、DNA修復に着目したシミ改善の新アプローチを国際学会で発表へ / 業界全般・経営(市場データ・セミナー) — ホットペッパービューティーアカデミー、「美容センサス2026」解説セミナーを11月9日開催
-
-出典:
-理美容ニュース「リビアス、ペットサロン領域に進出」: https://ribiyo-news.jp/?p=51611
-株式会社MIXI(理美容ニュース)「現役美容師が2026年秋冬トレンドを予測」: https://ribiyo-news.jp/?p=51613
-一般社団法人エステティックグランプリ(PR TIMES)「エステティックグランプリ17期 新理事体制でスタート！8代目理事長に中村志帆（株式会社ARTBOX 代表取締役）が就任」: https://prtimes.jp/main/html/rd/p/000000017.000045389.html
-ポーラ化成工業(理美容ニュース)「DNA修復に着目したシミ改善の新アプローチ」: https://ribiyo-news.jp/?p=51618
-ホットペッパービューティーアカデミー(理美容ニュース)「『美容センサス2026』から読み解くサロン利用の変化」: https://ribiyo-news.jp/?p=51606]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-27.mp3" length="1529280" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-27.mp3</guid>
-      <pubDate>Sun, 27 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>254</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
