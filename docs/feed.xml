@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:09:33 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,26 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月28日</title>
+      <description><![CDATA[業界全般・経営(労務・業務委託) — 1月1日から個人事業者の業務中のけがも労基署へ報告、サロン側が報告役になる場合も / 美容室・理美容(SNS集客) — 美容師86名の「SNS投稿祭」、2か月で総再生1,270万回 / アイビューティー(客単価・メニュー設計) — メンズ眉毛サロンの新規会計、24.1%が眉以外のワックスも利用 / ネイル(新市場・資格) — 日本スポーツネイル協会が設立、「スポーツネイリスト」と認定サロンの制度を整備へ / エステ(高単価・小規模運営) — 福岡・浄水通に1日2枠限定のプライベートスパ、60分3万8,500円 / ヘッドスパ・リラクゼーション(多店舗展開) — ドライヘッドスパ「癒し〜ぷ」、群馬県太田市と千葉県柏市に新店 / 業界全般・経営(ホームページ・AI) — 話しかけて更新するAIホームページ「YOTTE.」が提供開始
+
+出典:
+島根労働局「個人事業者等も、業務上災害にあった場合には報告が必要になります」: https://jsite.mhlw.go.jp/shimane-roudoukyoku/content/contents/002933854.pdf
+富山労働局「個人事業者等死傷病報告制度について」: https://jsite.mhlw.go.jp/toyama-roudoukyoku/content/contents/002918667.pdf
+PR TIMES「プルエクステのクリエイトワン、SNS投稿祭で総再生数1,270万回達成」: https://prtimes.jp/main/html/rd/p/000000019.000056504.html
+PR TIMES「メンズ眉毛サロン利用実態調査」: https://prtimes.jp/main/html/rd/p/000000002.000195668.html
+PR TIMES「一般社団法人日本スポーツネイル協会が設立」: https://prtimes.jp/main/html/rd/p/000000001.000197078.html
+PR TIMES「プライベートスパ『BI-SU Private Spa JOSUI』が福岡・浄水通に誕生」: https://prtimes.jp/main/html/rd/p/000000169.000083751.html
+癒し〜ぷ「太田店が12月23日オープン」: https://iyasheep.com/news/6161/
+癒し〜ぷ「ぷらす柏店がオープン」: https://iyasheep.com/news/6162/
+PR TIMES「AIホームページサービス『YOTTE.』を提供開始」: https://prtimes.jp/main/html/rd/p/000000085.000051213.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-28.mp3" length="2383632" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>397</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月27日</title>
       <description><![CDATA[業界全般・経営(税制改正) — 2027年度税制改正の大綱を閣議決定、飲食費の基準は1人1万2,000円以下へ / 美容室・理美容(予算・支援策) — 厚労省の2027年度予算、生活衛生関係営業向けは31%増の55億円 / アイビューティー(人材・働き方) — 眉毛サロン「i'm」など約150店舗のWIZ、ホワイト企業認定ゴールドを取得 / 業界全般・経営(消費者調査) — 見た目への自己投資は月平均2万4,820円、40代は眉・まつ毛ケアの満足度が35.7% / エステ(商材選定・リピート) — 業務用ピーリングの追加注文、1位は「ララピール」 b-modelsが自社の出荷を集計 / ネイル(AI検索・集客) — 小樽の146店をAIで調査、ネイルサロンは14店中12店が「おすすめ」に登場 / 美容室・理美容(開業・出店支援) — 開業支援の「B-OPEN」に集客マニアが加盟、物件契約前に集客見通しを分析
@@ -1546,21 +1566,6 @@ PR TIMES(ヘアカラー専門店fufu)「業界NO.1の店舗数 ヘアカラー�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-29.mp3</guid>
       <pubDate>Tue, 29 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>265</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月28日</title>
-      <description><![CDATA[業界全般・経営(展示会・商材トレンド) — 「BEYOND BEAUTY TOKYO 2026」、9月30日に東京ビッグサイトで初開催 / 美容室・理美容・エステ共通(設備・コスト管理) — リファドライヤー修理センター、旧モデルも含め全機種対応、累計2000件の修理を達成 / 業界全般・経営(業界団体連携・DX集客) — 「Beauty Park倶楽部」と美容室ボランタリーチェーン「CVC」がオフィシャルパートナー契約 / 美容室・理美容(人材育成・教育) — 高山美容専門学校、現役サロンとタッグを組む「恋's CONTEST」に初参戦
-
-出典:
-ビュートピア(Beautopia)「【9/30〜10/2】機能性コスメと美容テクノロジーが集結『BEYOND BEAUTY TOKYO 2026』初開催」: https://www.beautopia.jp/195463/
-リファドライヤー修理センター(理美容ニュース)「リファドライヤー修理センター、旧モデル含む全機種に対応」: https://ribiyo-news.jp/?p=51622
-株式会社オーエス(PR TIMES)「美容業界の健全な発展と価値向上を目指して Beauty Park倶楽部とCVC(Challenge Voluntary Chain)がオフィシャルパートナー契約を締結」: https://prtimes.jp/main/html/rd/p/000000027.000025022.html
-高山美容専門学校(Koubo)「高山美容専門学校が『恋's CONTEST』初参戦!人気サロンと協働で作品を作成し、現場の即戦力となるスキルを磨く」: https://koubo.jp/press-release/prtimes/c179777_r2]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-28.mp3" length="1354032" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-28.mp3</guid>
-      <pubDate>Mon, 28 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>225</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
