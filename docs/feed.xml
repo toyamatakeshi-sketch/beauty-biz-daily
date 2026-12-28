@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:09:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:10:41 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,24 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月29日</title>
+      <description><![CDATA[エステ(脱毛・前払い契約) — ミュゼプラチナム、破産した新宿レディースクリニックの会員に全身脱毛1回を無償提供 / 美容室・理美容(男性市場) — 男性メイクの受容度は日本2.80、韓国・英国を下回る 美・プラザ協同組合が調査 / 美容室・理美容(顧客ニーズ・カラー) — 見つけたら気になる髪、1位は「白髪が目立つ」59.0% fufuが調査 / 美容室・理美容(店舗設計) — TAYA中野店、カラーラボをフロア中央に 「見せる」と「隠す」を分けた設計 / 業界全般・経営(AI検索・集客) — 脱毛10社のAI回答を調査、名前が挙がる順位と公式サイトの引用順位は一致せず / ヘッドスパ・リラクゼーション(カウンセリング機器) — 松山のストレッチ整体「P・STRETCH」、約1分のAI姿勢診断を施術と組み合わせ
+
+出典:
+PR TIMES「ミュゼプラチナム、新宿レディースクリニック会員さまへの脱毛継続支援を実施」: https://prtimes.jp/main/html/rd/p/000000034.000167254.html
+JC-NET「新宿レディースクリニック会が破産」: https://n-seikei.jp/2026/12/shinjuku-ladies-clinic-hasan-2026.html
+PR TIMES「アジアにおける男性の外見マネジメント新市場の調査・研究 結果のお知らせ」: https://prtimes.jp/main/html/rd/p/000000003.000189900.html
+PR TIMES「見つけたら気になる髪のポイントランキング」: https://prtimes.jp/main/html/rd/p/000000137.000016863.html
+Beautopia「カラーラボ中心に回遊するTAYA中野店」: https://www.beautopia.jp/223222/
+PR TIMES「脱毛サロン・クリニック10社のAI回答を調査」: https://prtimes.jp/main/html/rd/p/000000054.000186744.html
+PR TIMES「AI姿勢診断機器『Bodydot』導入」: https://prtimes.jp/main/html/rd/p/000000699.000004256.html]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-29.mp3" length="2198160" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>366</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月28日</title>
       <description><![CDATA[業界全般・経営(労務・業務委託) — 1月1日から個人事業者の業務中のけがも労基署へ報告、サロン側が報告役になる場合も / 美容室・理美容(SNS集客) — 美容師86名の「SNS投稿祭」、2か月で総再生1,270万回 / アイビューティー(客単価・メニュー設計) — メンズ眉毛サロンの新規会計、24.1%が眉以外のワックスも利用 / ネイル(新市場・資格) — 日本スポーツネイル協会が設立、「スポーツネイリスト」と認定サロンの制度を整備へ / エステ(高単価・小規模運営) — 福岡・浄水通に1日2枠限定のプライベートスパ、60分3万8,500円 / ヘッドスパ・リラクゼーション(多店舗展開) — ドライヘッドスパ「癒し〜ぷ」、群馬県太田市と千葉県柏市に新店 / 業界全般・経営(ホームページ・AI) — 話しかけて更新するAIホームページ「YOTTE.」が提供開始
@@ -1550,22 +1568,6 @@ PR TIMES(一般社団法人エステティックグランプリ)「エステテ�
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-30.mp3</guid>
       <pubDate>Wed, 30 Sep 2026 06:00:00 +0900</pubDate>
       <itunes:duration>284</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月29日</title>
-      <description><![CDATA[業界全般・経営(予約・カルテのDX) — 美容サロン向け管理サービス「Reserve.M」、登録サロン数が2,000件を突破 / ヘッドスパ(新業態・美髪特化) — 武内製薬とSENSE OF HUMOUR、恵比寿に「美髪を育む」ヘッドスパを12月開業へ / 美容室・理美容(薬剤選定・仕入れ) — 美容師100人調査、ヘアカラー2剤は「発色・染まり」を最重視 / 美容室・理美容(低価格カラー専門店の拡大) — ヘアカラー専門店fufu、ファボーレ富山店をオープン、直営160店舗超 / 業界全般・経営(商材開発・集客) — temiru、大阪の美容2展示会で商品持ち込み相談ブースを出展
-
-出典:
-PR TIMES(株式会社Reserve.M)「現役ネイリストがつくった美容サロン向けオールインワン管理サービス「Reserve.M」、登録サロン数2,000件を突破」: https://prtimes.jp/main/html/rd/p/000000003.000191294.html
-PR TIMES(武内製薬)「武内製薬が挑む、新たな体験 SENSE OF HUMOURと共同で「美髪を育む」ヘッドスパ「S.P.A by SENSE OF HUMOUR」を2026年12月にオープン」: https://prtimes.jp/main/html/rd/p/000000438.000073177.html
-理美容ニュース「美容師100人調査、ヘアカラー2剤は「発色・染まり」を重視」: https://ribiyo-news.jp/?p=51634
-PR TIMES(ヘアカラー専門店fufu)「業界NO.1の店舗数 ヘアカラー専門店fufu、ファボーレ富山店をオープン」: https://prtimes.jp/main/html/rd/p/000000126.000016863.html
-理美容ニュース「「そのサンプル、誰に届ける?」 temiru、大阪の美容2展示会で商品持ち込み相談」: https://ribiyo-news.jp/?p=51626]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-29.mp3" length="1590768" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-29.mp3</guid>
-      <pubDate>Tue, 29 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>265</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
