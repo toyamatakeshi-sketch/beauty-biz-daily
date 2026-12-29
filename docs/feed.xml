@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:10:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:09:00 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,25 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2026年12月30日</title>
+      <description><![CDATA[業界全般・経営(法規制・業務委託) — 改正公益通報者保護法、中小企業の認知は48.2% フリーランスも保護対象に / 業界全般・経営(人材・労務) — スキマバイト活用企業の25.7%が保険や有給のルールを「知らない」 / 業界全般・経営(賃上げ・人手不足) — 中小企業の53%が2027年度に賃上げ予定、人手不足倒産は年間最多を更新 / 美容室・理美容(成人式・着付け) — 広島の写真館グループ、成人式で1,000名以上の着付けとヘアメイクに対応 / アイビューティー(サブスク・客単価) — メンズ眉毛サロン「Men'sルール一宮店」、月額9,800円からの定額プラン / エステ(専門特化・異業種参入) — 焼肉「ふたご」のFTG、くすみケア専門サロンが1周年で延べ500人以上来店 / ヘッドスパ・リラクゼーション(販促・記念日) — 1月11日は「髪について考える日」、頭皮ケア提案のきっかけに
+
+出典:
+東京商工リサーチ「『改正公益通報者制度』施行 認知は49.8%止まり」: https://www.tsr-net.co.jp/data/detail/1203699_1527.html
+東京商工リサーチ「退職代行とスキマバイトに注がれる眼差し」: https://www.tsr-net.co.jp/data/detail/1203680_1527.html
+KSB瀬戸内海放送(ANN)「来年度は半数超の中小企業が賃上げへ」: https://news.ksb.co.jp/ann/article/17164091
+東京商工リサーチ「2026年を振り返って 企業倒産は3年連続で1万件超へ」: https://www.tsr-net.co.jp/data/detail/1203670_1527.html
+PR TIMES「トータルスタジオフォセット 成人式の着付け・ヘアメイク」: https://prtimes.jp/main/html/rd/p/000000080.000150164.html
+PR TIMES「Men'sルール一宮店 月額プラン開始」: https://prtimes.jp/main/html/rd/p/000000291.000161189.html
+PR TIMES「Dr. Melanin Labo TOKYO 渋谷がオープン1周年」: https://prtimes.jp/main/html/rd/p/000000275.000019564.html
+理美容ニュース「1月11日は『髪について考える日』」: https://ribiyo-news.jp/?p=52580]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-30.mp3" length="2360592" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-12-30.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>393</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2026年12月29日</title>
       <description><![CDATA[エステ(脱毛・前払い契約) — ミュゼプラチナム、破産した新宿レディースクリニックの会員に全身脱毛1回を無償提供 / 美容室・理美容(男性市場) — 男性メイクの受容度は日本2.80、韓国・英国を下回る 美・プラザ協同組合が調査 / 美容室・理美容(顧客ニーズ・カラー) — 見つけたら気になる髪、1位は「白髪が目立つ」59.0% fufuが調査 / 美容室・理美容(店舗設計) — TAYA中野店、カラーラボをフロア中央に 「見せる」と「隠す」を分けた設計 / 業界全般・経営(AI検索・集客) — 脱毛10社のAI回答を調査、名前が挙がる順位と公式サイトの引用順位は一致せず / ヘッドスパ・リラクゼーション(カウンセリング機器) — 松山のストレッチ整体「P・STRETCH」、約1分のAI姿勢診断を施術と組み合わせ
@@ -1551,23 +1570,6 @@ Beautopia(2026年10月度 日本公庫の金利): https://www.beautopia.jp/21953
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-10-01.mp3</guid>
       <pubDate>Thu, 01 Oct 2026 06:00:00 +0900</pubDate>
       <itunes:duration>300</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年9月30日</title>
-      <description><![CDATA[業界全般・経営(市場データ) — 美容室の利用率1位は三重県、1回あたり金額1位は石川県、ホットペッパービューティーアカデミー調査 / 美容室・理美容(店舗設備) — clay、セミオーダーのサロンミラー「salomirror」を販売開始 / 美容室・理美容(機器・仕入れ) — ホリスティックキュアーズ、新ブランド第1弾のスマートドライヤーを10月19日から展開 / エステ(OEM・店販) — アント、業務用ハーブピーリングを50個から自社ブランド化できるサービス / ネイル(人材育成・集客) — CLASTYLE、「集客力のあるネイリスト実践講座」を10月に開講、説明会は本日 / エステ(技術研修・イベント) — エステティックグランプリ、11月25日に大阪で実技勉強会、先着100名
-
-出典:
-ビュートピア「【都道府県ランキング2026】美容室の利用率1位は三重県、金額1位は石川県」: https://www.beautopia.jp/219253/
-理美容ニュース「clay、セミオーダーサロンミラー「salomirror」を販売開始」: https://ribiyo-news.jp/?p=51644
-ビュートピア「ホリスティックキュアーズ、新ブランド「ミライホリスティックプロダクツ」第1弾は「スマートドライヤー」」: https://www.beautopia.jp/218256/
-PR TIMES(株式会社アント)「業務用ハーブピーリングのオリジナルブランド化サービス」: https://prtimes.jp/main/html/rd/p/000000004.000184517.html
-PR TIMES(CLASTYLE)「CLASTYLE PRO ACADEMY 集客力のあるネイリスト実践講座」: https://prtimes.jp/main/html/rd/p/000000198.000005458.html
-PR TIMES(一般社団法人エステティックグランプリ)「エステティックグランプリ 大阪リアル勉強会」: https://prtimes.jp/main/html/rd/p/000000018.000045389.html]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-30.mp3" length="1707696" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-09-30.mp3</guid>
-      <pubDate>Wed, 30 Sep 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>284</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
