@@ -5,7 +5,7 @@
     <link>https://toyamatakeshi-sketch.github.io/beauty-biz-daily/</link>
     <description><![CDATA[美容室・ネイルサロン・ヘッドスパ・アイサロン・エステなど、美容サロン経営に役立つ最新ニュースを毎朝お届けする番組です。]]></description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:10:05 +0000</lastBuildDate>
     <atom:link href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ビューティービジネス・デイリー</itunes:author>
     <itunes:owner>
@@ -15,6 +15,25 @@
     <itunes:image href="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>ビューティービジネス・デイリー 2027年1月2日</title>
+      <description><![CDATA[業界全般・経営(物価・固定費) — 2027年も物価高が続く見通し、家賃の引き上げにも備えを / 美容室・理美容(上場企業動向) — 理美容関連の2026年株価、ミルボンは年初から約5割高 値下がりが多数 / 業界全般・経営(男性市場) — 韓国・中国・タイの男性美容、共通点は「身だしなみ」として広がること / ネイル(人材・資格) — 1月のネイリスト検定、受験票が届かない場合の問い合わせは4日から8日まで / アイビューティー(新規集客・口コミ) — 名古屋のまつげ・眉毛サロン、1月限定の新規クーポン 口コミは5か月で101件増 / エステ(商材選定・専売品) — 韓国のサロン専売化粧品「Belinic」、日本公式サイトで導入手順を公開 / ヘッドスパ・リラクゼーション(時短・メニュー設計) — 札幌の美容室、髪もメイクもそのままの「アラビアンヘッドスパ」を開始
+
+出典:
+Beautopia「2027年の経済はどうなる!? 消費税減税や物価高の行方は」: https://www.beautopia.jp/222481/
+理美容ニュース「2026年、理美容関連上場企業16社の株価動向」: https://ribiyo-news.jp/?p=52586
+理美容ニュース「韓国・中国・タイの男性美容事情を調査 美・プラザ協同組合」: https://ribiyo-news.jp/?p=52588
+日本ネイリスト検定試験センター「お知らせ(2027年冬期検定試験)」: https://www.nail-kentei.or.jp/
+日本ネイリスト検定試験センター「2027年春期以降のタイムスケジュール変更」: https://www.nail-kentei.or.jp/pdf/timetable.pdf
+PR TIMES「ケイトステージラッシュ名古屋金山店、眉毛パーマの1月限定クーポンを掲載」: https://prtimes.com/main/html/rd/p/000000308.000161189.html
+PR TIMES「Belinic(ベリニック)、日本公式サイトを公開」: https://prtimes.com/main/html/rd/p/000000046.000185317.html
+オアシスあんく「アラビアンヘッドスパ」: https://www.ankh-jp.com/ankh-menu-blog/15haskap/11896/]]></description>
+      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2027-01-02.mp3" length="2336544" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+      <itunes:duration>389</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ビューティービジネス・デイリー 2027年1月1日</title>
       <description><![CDATA[業界全般・経営(給与計算・税務) — 1月に支払う給与から源泉徴収税額表が新しく 防衛特別所得税も開始 / 業界全般・経営(事務負担) — 源泉徴収票の税務署への提出が不要に、市区町村への報告書で「提出済み」扱い / 業界全般・経営(社会保険・両立支援) — 育児や介護で給与が急減、社会保険料を翌月から下げられる特例が開始 / 美容室・理美容(店販・顧客ニーズ) — 毎日トリートメントを使う人の40.8%が仕上がりに不満、200人調査 / ネイル(店販・ホームケア) — OPIのペン型キューティクル美容液、外出先でも使える店販商品に / ヘッドスパ・リラクゼーション(価格設計・新規集客) — つくばの専門店「睡月」が1周年、LINE予約に初回価格 / エステ(カウンセリング・客単価) — 「お客様の予算を決めつけない」、エステティックグランプリが提案力の勉強会
@@ -1558,22 +1577,6 @@ PR TIMES(パーフェクト社×Lisono Snaplyze): https://prtimes.jp/main/html/r
       <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-10-04.mp3</guid>
       <pubDate>Sun, 04 Oct 2026 06:00:00 +0900</pubDate>
       <itunes:duration>249</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ビューティービジネス・デイリー 2026年10月3日</title>
-      <description><![CDATA[美容室・理美容(集客・AI) — 美容室専用の集客AIアプリ「SALOMATE」、10月5日に正式提供開始 / 業界全般・経営(社会貢献・顧客接点) — サロンで乳がん検診を啓発、ピンクリボン月間に大阪公立大学と協働 / 美容室・理美容(顧客調査) — 白髪がすてきな有名人、吉川晃司さんと近藤サトさんが3年連続トップ / エステ(人材・資格) — 美容ライト脱毛講習の第19回、10月30日まで受付 / 業界全般・経営(展示会・商談機会) — 10月はビューティーワールド大阪、11月は東京ネイルエキスポ
-
-出典:
-PR TIMES(SALOMATE 正式提供開始): https://prtimes.jp/main/html/rd/p/000000020.000190071.html
-PR TIMES(サロンでの乳がん検診啓発): https://prtimes.jp/main/html/rd/p/000000003.000089086.html
-理美容ニュース(白髪がすてきな有名人): https://ribiyo-news.jp/?p=51693
-理美容ニュース(美容ライト脱毛講習): https://ribiyo-news.jp/?p=51691
-Beautopia(美容業界の展示会・見本市・商談会カレンダー): https://www.beautopia.jp/176534/]]></description>
-      <enclosure url="https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-10-03.mp3" length="1544400" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://toyamatakeshi-sketch.github.io/beauty-biz-daily/audio/2026-10-03.mp3</guid>
-      <pubDate>Sat, 03 Oct 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>257</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
